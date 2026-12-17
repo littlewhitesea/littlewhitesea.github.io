@@ -3,7 +3,7 @@ papers:
 
   - title: "Scaling World-Model Reinforcement Learning Through Diffusion Policy Optimization"
     authors: "Xiaoyuan Cheng, Wenxuan Yuan, Zhancun Mu, Yuanzhao Zhang, Yiming Yang, <b>Hai Wang</b>, Zhuo Sun, Che Liu"
-    venue: "Preprint'26."
+    venue: "ICLR'27: International Conference on Learning Representations."
     paper_pdf: "https://arxiv.org/pdf/2605.26282"
     project_page: "https://wenxuan52.github.io/mbdpo-page/"
     code: "https://github.com/Edmond1Cheng/MBDPO"
