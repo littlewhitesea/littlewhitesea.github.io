@@ -9,6 +9,14 @@ papers:
     code: "https://github.com/Edmond1Cheng/MBDPO"
     selected: y
 
+  - title: "360FST: Fusing Spherical and Style LoRAs for Stylized 360-Degree Panoramic Image Generation"
+    authors: "<b>Hai Wang</b>, Mingzhi Dong, Stanislav Frolov, Xiaochen Yang, Jing-Hao Xue"
+    venue: "Preprint'26."
+    paper_pdf: "https://arxiv.org/pdf/xxxx.xxxxx"
+    project_page: "https://littlewhitesea.github.io/360FST.github.io/"
+    code: "https://github.com/littlewhitesea/360FST"
+    selected: y
+
   - title: "Probing CLIP's Comprehension of 360-Degree Textual and Visual Semantics"
     authors: "<b>Hai Wang</b>, Xiaochen Yang, Mingzhi Dong, Jing-Hao Xue"
     venue: "Preprint'26."
