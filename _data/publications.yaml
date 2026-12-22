@@ -12,7 +12,7 @@ papers:
   - title: "360FST: Fusing Spherical and Style LoRAs for Stylized 360-Degree Panoramic Image Generation"
     authors: "<b>Hai Wang</b>, Mingzhi Dong, Stanislav Frolov, Xiaochen Yang, Jing-Hao Xue"
     venue: "Preprint'26."
-    paper_pdf: "https://arxiv.org/pdf/xxxx.xxxxx"
+    paper_pdf: "https://arxiv.org/pdf/2612.33018"
     project_page: "https://littlewhitesea.github.io/360FST.github.io/"
     code: "https://github.com/littlewhitesea/360FST"
     selected: y
